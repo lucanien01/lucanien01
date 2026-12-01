@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> A petshop owner had a parrot with a sign on its cage that said “Parrot repeats everything it hears.”A young man bought the parrot and for two weeks he spoke to it and it didn't say a word. He returned the parrot but the shopkeeper said he never lied about the parrot. How can this be?
+> Rungs of a Ladder The rungs of a 10 foot ladder attached to a ship are 1 foot apart. If the water is rising at the rate of one foot an hour, how long will it take until the water covers over the ladder?...
 
 <details>
 <summary>💡 Show Answer</summary>
 
-The parrot was deaf!
+It will never cover the ladder because as the water rises, so will the floating ship
 
 </details>
 
