@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> You can see nothing else When you look in my face, I will look you in the eye And I will never lie.
+> There is a pink single story house and everything in it is pink. The doors are pink, the windows are pink and the TV is pink. What color are the stairs....
 
 <details>
 <summary>💡 Show Answer</summary>
 
-I am your reflection
+There are no stairs in a single story house
 
 </details>
 
