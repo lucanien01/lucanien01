@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> how many animals did moses take on the arc with him?
+> There was a green house. Inside the green house there was a white house Inside the white house there was a red house. Inside the red house there were lots of babies.
 
 <details>
 <summary>💡 Show Answer</summary>
 
-none. noah went on the arc not moses
+This is a watermelon
 
 </details>
 
