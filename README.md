@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> You heard me before, Yet you hear me again, Then I die, 'Till you call me again.
+> Alice is walking throught the forest of forgetfulness. She wants to know what day of the week it is. She stops and asks a lion and a unicorn. Now the lion lies all of the time on Monday, Tuesday, and Wednesday. The unicorn always lies on Thursday, Friday and Saturday.  Alice asks the lion what day it is, he says, “Well, yesterday was one of my lying days.”Alice can't figure it out just from the lion's answer so she asks the unicorn and the unicorn says, “Yesterday was also one of my lying days.”What day is it?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-Hello...Hello...Hello I am an echo
+Thursday
 
 </details>
 
