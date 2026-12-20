@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> When one does not know what it is, then it is something; but when one knows what it is, then it is nothing.
+> I have no legs or arms but I still eat with a fork everyday, What am I?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-A riddle
+a snake
 
 </details>
 
