@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> I have no legs or arms but I still eat with a fork everyday, What am I?
+> I am the black child of a white father, a wingless bird, flying even to the clouds of heaven. I give birth to tears of mourning in pupils that meet me, even though there is no cause for grief, and at once on my birth I am dissolved into air.  Who am I?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-a snake
+I am Smoke
 
 </details>
 
