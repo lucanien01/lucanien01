@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> What is once in a minute, twice in a moment, and never in a thousand years?
+> What two things can you never eat for breakfast?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-The letter M
+Lunch and dinner
 
 </details>
 
