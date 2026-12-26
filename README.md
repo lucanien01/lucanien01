@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> What goes into the water black and comes out red?
+> A man was born in 1898 He is still alive now at the age 33 How is this possible ?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-A lobster
+he was born in room 1898 in the hospital
 
 </details>
 
