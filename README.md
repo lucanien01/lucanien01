@@ -4,12 +4,12 @@ Welcome to my GitHub profile!
 
 ## 🧩 Daily Puzzle
 
-> What kind of coat can be put on only when wet?
+> Many things can create one, it can be of any shape or size, it is created for various reasons, and it can shrink or grow with time. What is it?
 
 <details>
 <summary>💡 Show Answer</summary>
 
-A coat of paint
+A Hole
 
 </details>
 
